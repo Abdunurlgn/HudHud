@@ -225,7 +225,7 @@ export const translations = {
 
   am: {
     'meta.title': 'የሐጅና ዑምራ አገልግሎት',
-    'nav.brand': 'ሐጅና ዑምራ',
+    'nav.brand': 'HudHud',
     'nav.packages': 'ፓኬጆች',
     'nav.register': 'ምዝገባ',
     'nav.track': 'ሁኔታ ይከታተሉ',
@@ -411,7 +411,7 @@ export const translations = {
     'footer.quickLinks': 'ፈጣን ማስፈንጠሪያዎች',
     'footer.contact': 'አድራሻ እና ስልክ',
     'footer.address': 'ቦሌ ክፍለ ከተማ፣ አዲስ አበባ፣ ኢትዮጵያ',
-    'footer.phone': '+251 900 000 000',
+    'footer.phone': '+251952298829',
     'footer.hours': 'ሰኞ – ቅዳሜ፦ ከጠዋቱ 2:30 – 11:30',
     'footer.license': 'በቱሪዝም ሚኒስቴር እና እስልምና ጉዳዮች እውቅና ያለው',
     'top.whatsapp': 'በWhatsApp ያናግሩን',
