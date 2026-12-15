@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-pine-50: #f2f7f5;
+  --color-pine-100: #dceae5;
+  --color-pine-800: #164e3f;
+  --color-pine-900: #0e3b30;
+  --color-pine-950: #07221b;
+  --color-gold-300: #f3d280;
+  --color-gold-500: #c9962b;
+  --color-sand-100: #f7f4ed;
+  --color-paper: #faf9f6;
+  --color-ink: #17211d;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-pine {
+    @apply bg-pine-900 text-white hover:bg-pine-800;
+  }
+  .btn-gold {
+    @apply bg-gold-500 text-pine-950 hover:bg-gold-300;
+  }
+  .btn-ghost {
+    @apply border border-white/30 text-white hover:bg-white/10;
+  }
+  .field-input {
+    @apply w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-ink focus:border-pine-800 focus:outline-none;
+  }
+}
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-bg {
+  animation: slowZoom 18s ease-in-out infinite alternate;
+}
+
+.animate-hero-text {
+  animation: fadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.card-hover {
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(14, 59, 48, 0.16);
+}
